@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Setting Up Your Business in Finland — Resource Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy:  #1B2A4A;
+    --teal:  #2EBFA5;
+    --gold:  #E8A838;
+    --white: #FFFFFF;
+    --lgray: #F4F6F9;
+    --mgray: #8A9BB0;
+    --dgray: #3A4A5C;
+    --border:#D8E2F0;
+    --green-bg:#D4EDDA; --green-tx:#155724;
+    --amber-bg:#FFF3CD; --amber-tx:#856404;
+    --red-bg:  #F8D7DA; --red-tx:  #721C24;
+    --blue-bg: #D1ECF1; --blue-tx: #0C5460;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--lgray); color: var(--navy); }
+  .notice-banner { background: #2d6a4f; padding: 0.55rem 2rem; text-align: center; font-size: 0.78rem; color: #d8f3dc; letter-spacing: 0.01em; }
+  .notice-banner strong { color: #fff; }
+  .hero { background: var(--navy); padding: 3rem 2rem 2.2rem; position: relative; overflow: hidden; }
+  .hero::before { content:''; position:absolute; left:0; top:0; bottom:0; width:6px; background:var(--teal); }
+  .hero::after  { content:''; position:absolute; top:0; right:0; width:120px; height:6px; background:var(--gold); }
+  .hero-inner { max-width: 980px; margin: 0 auto; }
+  .hero-tag { display:inline-block; font-size:0.68rem; font-weight:600; letter-spacing:0.12em; text-transform:uppercase; color:var(--teal); border:1px solid var(--teal); padding:0.22rem 0.55rem; border-radius:2px; margin-bottom:0.9rem; }
+  .hero h1 { font-family:'DM Serif Display',serif; font-size:clamp(1.9rem,4vw,3rem); color:var(--white); line-height:1.15; margin-bottom:0.55rem; }
+  .hero h1 em { color:var(--teal); font-style:normal; }
+  .hero-sub { font-size:0.9rem; color:var(--mgray); margin-bottom:1.6rem; max-width:580px; line-height:1.6; }
+  .search-wrap { position:relative; max-width:360px; margin-bottom:1.5rem; }
+  .search-wrap input { width:100%; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.18); border-radius:6px; padding:0.52rem 0.9rem 0.52rem 2.1rem; color:var(--white); font-family:'DM Sans',sans-serif; font-size:0.85rem; outline:none; transition:border-color 0.2s; }
+  .search-wrap input::placeholder { color:var(--mgray); }
+  .search-wrap input:focus { border-color:var(--teal); }
+  .search-icon { position:absolute; left:0.65rem; top:50%; transform:translateY(-50%); color:var(--mgray); font-size:0.82rem; pointer-events:none; }
+  .session-badges { display:flex; gap:0.6rem; flex-wrap:wrap; }
+  .badge { background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.14); color:var(--white); font-size:0.75rem; padding:0.28rem 0.7rem; border-radius:20px; display:flex; align-items:center; gap:0.35rem; }
+  .badge .dot { width:6px; height:6px; border-radius:50%; background:var(--teal); flex-shrink:0; }
+  .filter-bar { background:var(--navy); border-top:1px solid rgba(255,255,255,0.08); padding:0 2rem; position:sticky; top:0; z-index:100; }
+  .filter-bar-inner { max-width:980px; margin:0 auto; display:flex; flex-wrap:wrap; gap:0; }
+  .filter-btn { background:none; border:none; border-bottom:3px solid transparent; color:var(--mgray); font-family:'DM Sans',sans-serif; font-size:0.8rem; font-weight:500; padding:0.8rem 1rem; cursor:pointer; white-space:nowrap; transition:color 0.2s,border-color 0.2s; }
+  .filter-btn:hover { color:var(--white); }
+  .filter-btn.active { color:var(--teal); border-bottom-color:var(--teal); }
+  .main { max-width:980px; margin:0 auto; padding:2.5rem 2rem 4rem; }
+  .section { margin-bottom:2.8rem; }
+  .section.hidden { display:none; }
+  .section-header { display:flex; align-items:center; gap:0.7rem; margin-bottom:1.2rem; }
+  .section-icon { width:34px; height:34px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:1rem; flex-shrink:0; }
+  .section-header h2 { font-family:'DM Serif Display',serif; font-size:1.3rem; color:var(--navy); }
+  .card-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(265px,1fr)); gap:1rem; }
+  .card { background:var(--white); border:1px solid var(--border); border-radius:10px; padding:1rem 1.15rem; text-decoration:none; color:inherit; display:flex; flex-direction:column; gap:0.35rem; transition:transform 0.18s,box-shadow 0.18s,border-color 0.18s; position:relative; overflow:hidden; }
+  .card::before { content:''; position:absolute; left:0; top:0; bottom:0; width:3px; background:var(--accent,var(--teal)); opacity:0; transition:opacity 0.18s; }
+  .card:hover { transform:translateY(-2px); box-shadow:0 6px 20px rgba(27,42,74,0.10); border-color:var(--accent,var(--teal)); }
+  .card:hover::before { opacity:1; }
+  .card-type { font-size:0.67rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; color:var(--accent,var(--teal)); }
+  .card-name { font-size:0.93rem; font-weight:600; color:var(--navy); line-height:1.3; }
+  .card-desc { font-size:0.81rem; color:var(--dgray); line-height:1.55; flex:1; }
+  .card-url { font-size:0.73rem; color:var(--mgray); display:flex; align-items:center; gap:0.3rem; margin-top:0.25rem; }
+  .card-url svg { width:10px; height:10px; flex-shrink:0; opacity:0.55; }
+  .pill-row { display:flex; flex-wrap:wrap; gap:0.3rem; margin-top:0.3rem; }
+  .pill { display:inline-block; font-size:0.66rem; font-weight:600; padding:0.14rem 0.45rem; border-radius:20px; }
+  .pill-free { background:var(--green-bg); color:var(--green-tx); }
+  .pill-eng  { background:var(--blue-bg);  color:var(--blue-tx); }
+  .pill-gov  { background:#E2E3E5; color:#383D41; }
+  .pill-paid { background:var(--amber-bg); color:var(--amber-tx); }
+  .pill-new  { background:#FDE8FF; color:#5B0F6A; }
+  .pill-warn { background:var(--red-bg);   color:var(--red-tx); }
+  .callout { background:var(--navy); border-radius:10px; padding:1.15rem 1.3rem; display:flex; gap:1rem; align-items:flex-start; margin-bottom:1rem; }
+  .callout-icon { font-size:1.3rem; flex-shrink:0; margin-top:0.1rem; }
+  .callout-body h3 { font-size:0.88rem; font-weight:600; color:var(--teal); margin-bottom:0.3rem; }
+  .callout-body p { font-size:0.81rem; color:var(--mgray); line-height:1.6; }
+  .callout-body a { color:var(--gold); text-decoration:none; }
+  .callout-body a:hover { text-decoration:underline; }
+  .change-alert { background:#fff8e1; border:1px solid #ffe082; border-radius:8px; padding:0.8rem 1rem; font-size:0.8rem; color:#5d4037; margin-bottom:1rem; display:flex; gap:0.6rem; align-items:flex-start; line-height:1.55; }
+  .change-alert .ca-icon { flex-shrink:0; font-size:1rem; }
+  .change-alert strong { color:#3e2723; }
+  .tip-row { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:0.7rem; margin-bottom:1.5rem; }
+  .tip { background:var(--white); border-left:4px solid var(--accent,var(--teal)); border-radius:0 8px 8px 0; padding:0.75rem 0.9rem; font-size:0.79rem; color:var(--dgray); line-height:1.55; }
+  .tip strong { color:var(--navy); display:block; margin-bottom:0.2rem; font-size:0.82rem; }
+  .divider { height:1px; background:var(--border); margin:2.2rem 0; }
+  .glossary-wrap { background:var(--white); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+  .glossary-wrap table { width:100%; border-collapse:collapse; font-size:0.83rem; }
+  .glossary-wrap th { padding:0.65rem 1rem; text-align:left; font-weight:600; font-size:0.75rem; letter-spacing:0.04em; }
+  .quick-facts { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:0.8rem; margin-bottom:2rem; }
+  .qf-card { background:var(--white); border:1px solid var(--border); border-radius:8px; padding:0.85rem 1rem; }
+  .qf-label { font-size:0.68rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; color:var(--mgray); margin-bottom:0.3rem; }
+  .qf-value { font-size:1.1rem; font-weight:700; color:var(--navy); }
+  .qf-note  { font-size:0.73rem; color:var(--mgray); margin-top:0.15rem; }
+  .empty-state { text-align:center; padding:3rem 1rem; color:var(--mgray); display:none; }
+  .empty-state.visible { display:block; }
+  footer { background:var(--navy); padding:1.4rem 2rem; text-align:center; }
+  footer p { font-size:0.76rem; color:var(--mgray); }
+  footer a { color:var(--teal); text-decoration:none; }
+  .incubator-note { font-size:0.84rem; color:var(--dgray); margin-bottom:1.2rem; line-height:1.6; padding:0.8rem 1rem; background:var(--white); border-left:4px solid var(--teal); border-radius:0 8px 8px 0; }
+  @media(max-width:600px) {
+    .hero, .main { padding-left:1.25rem; padding-right:1.25rem; }
+    .filter-bar { padding:0 1rem; }
+    .hide-mobile { display:none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="notice-banner">
+  <strong>Verified April 2026</strong> — All links and service details checked and current
+</div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <span class="hero-tag">Finland Startup Resources · Verified April 2026</span>
+    <div style="font-size:0.72rem;font-weight:500;color:var(--mgray);letter-spacing:0.05em;margin-bottom:0.6rem;">Companion to the Pathways Pre-Incubator Program · University of Helsinki</div>
+    <h1>Setting Up Your Business<br><em>in Finland</em></h1>
+    <p class="hero-sub">A practical, verified guide to every institution, tool, and resource you need to start and run a business in Finland. Updated April 2026.</p>
+    <div class="search-wrap">
+      <span class="search-icon">🔍</span>
+      <input type="text" id="searchInput" placeholder="Search resources, e.g. 'bank' or 'VAT'…" autocomplete="off">
+    </div>
+    <div class="session-badges">
+      <span class="badge"><span class="dot"></span>46 resources</span>
+      <span class="badge"><span class="dot"></span>9 categories</span>
+      <span class="badge"><span class="dot" style="background:var(--gold)"></span>Verified April 2026</span>
+      <span class="badge"><span class="dot"></span>Finland-specific</span>
+    </div>
+  </div>
+</header>
+
+<nav class="filter-bar" aria-label="Resource categories">
+  <div class="filter-bar-inner">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="advisory">Advisory</button>
+    <button class="filter-btn" data-filter="incubators">Incubators &amp; Accelerators</button>
+    <button class="filter-btn" data-filter="grants">Grants &amp; Maps</button>
+    <button class="filter-btn" data-filter="registration">Registration</button>
+    <button class="filter-btn" data-filter="tax">Tax &amp; Pensions</button>
+    <button class="filter-btn" data-filter="legal">Legal &amp; IP</button>
+    <button class="filter-btn" data-filter="banking">Banking</button>
+    <button class="filter-btn" data-filter="community">Community &amp; Events</button>
+    <button class="filter-btn" data-filter="tools">Invoicing Tools</button>
+  </div>
+</nav>
+
+<main class="main">
+
+  <div class="quick-facts" id="quickFacts">
+    <div class="qf-card"><div class="qf-label">Company type</div><div class="qf-value">Osakeyhtiö (Oy)</div><div class="qf-note">Default for investment-ready startups</div></div>
+    <div class="qf-card"><div class="qf-label">PRH registration fee</div><div class="qf-value">€275</div><div class="qf-note">Online; €380 by post. Non-refundable.</div></div>
+    <div class="qf-card"><div class="qf-label">Min. share capital</div><div class="qf-value">€0</div><div class="qf-note">Since 2019; €500–2,500 recommended in practice</div></div>
+    <div class="qf-card"><div class="qf-label">VAT threshold</div><div class="qf-value">€20,000</div><div class="qf-note">Register at vero.fi once you exceed this</div></div>
+    <div class="qf-card"><div class="qf-label">VAT standard rate</div><div class="qf-value">25.5%</div><div class="qf-note">Raised from 24% in Sep 2024</div></div>
+    <div class="qf-card"><div class="qf-label">Corporate tax rate</div><div class="qf-value">20%</div><div class="qf-note">Flat rate on Oy profits</div></div>
+  </div>
+
+  <div class="callout" data-category="advisory">
+    <span class="callout-icon">🏙️</span>
+    <div class="callout-body">
+      <h3>Book Business Helsinki this week — it is free</h3>
+      <p>Business Helsinki provides free, expert business advisory to anyone starting a company in the Helsinki metro area. Sessions available in English, Finnish, Swedish, Spanish, Estonian, Russian and Arabic. Attend a "Starting a Business Info Event" first — it is recommended before booking a 1-on-1.<br><br>
+      <a href="https://www.hel.fi/en/business-and-work/start-a-business" target="_blank" rel="noopener">→ hel.fi/en/business-and-work/start-a-business</a> &nbsp;·&nbsp;
+      <a href="https://www.hel.fi/en/business-and-work/start-a-business/book-a-business-advisory-session" target="_blank" rel="noopener">→ Book a session</a></p>
+    </div>
+  </div>
+
+  <!-- ADVISORY -->
+  <section class="section" data-section="advisory">
+    <div class="section-header"><div class="section-icon" style="background:#E8F8F5">🧭</div><h2>Advisory &amp; Business Support</h2></div>
+    <div class="tip-row">
+      <div class="tip" style="--accent:var(--teal)"><strong>What to bring to Business Helsinki</strong>A 1-page description of your idea, your target customer, and how you plan to make money.</div>
+      <div class="tip" style="--accent:var(--gold)"><strong>Languages available</strong>English, Finnish, Swedish, Spanish, Estonian, Russian and Arabic.</div>
+      <div class="tip" style="--accent:var(--navy)"><strong>Outside Helsinki?</strong>Uusyrityskeskus is the national network of free advisory centres.</div>
+    </div>
+    <div class="card-grid">
+      <a class="card" href="https://www.hel.fi/en/business-and-work/start-a-business" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="advisory" data-name="Business Helsinki free advisory City of Helsinki start a business"><span class="card-type">Advisory</span><span class="card-name">Business Helsinki — Start a Business</span><span class="card-desc">Free business advisory from the City of Helsinki for anyone starting a company in the Helsinki region. 1-on-1 sessions, business plan guidance, legal form advice, grant information. Confidential and free.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>hel.fi/en/business-and-work/start-a-business</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span><span class="pill pill-gov">City of Helsinki</span></div></a>
+      <a class="card" href="https://www.hel.fi/en/business-and-work/start-a-business/book-a-business-advisory-session" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="advisory" data-name="Business Helsinki book advisory session appointment"><span class="card-type">Book a Session</span><span class="card-name">Business Helsinki — Book an Advisory Session</span><span class="card-desc">Direct booking link for a 1-on-1 session. Attend a "Starting a Business Info Event" first. Sessions available online and in person. Typical wait: 1–2 weeks.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>hel.fi — book-a-business-advisory-session</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">7 languages</span></div></a>
+      <a class="card" href="https://www.uusyrityskeskus.fi/en/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="advisory" data-name="Uusyrityskeskus national startup advisory enterprise agency Finland"><span class="card-type">National Advisory Network</span><span class="card-name">Uusyrityskeskus — Enterprise Agencies</span><span class="card-desc">National network of free startup advisory centres across Finland. If you are outside Helsinki, this is your local equivalent of Business Helsinki.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>uusyrityskeskus.fi/en</span><div class="pill-row"><span class="pill pill-free">Free</span></div></a>
+      <a class="card" href="https://www.businessfinland.fi/en/for-finnish-customers/services" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="advisory" data-name="Business Finland grants R&D funding innovation internationalisation"><span class="card-type">Grants &amp; Funding</span><span class="card-name">Business Finland</span><span class="card-desc">Finland's national innovation funding and internationalisation agency. Offers startup grants, R&D funding (incl. Sprint grants), and export support. Requires a registered Finnish company to apply.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>businessfinland.fi/en</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.tesi.fi/en/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="advisory" data-name="Tesi Finnish Industry Investment public VC fund LP"><span class="card-type">Public VC</span><span class="card-name">Tesi — Finnish Industry Investment</span><span class="card-desc">State-owned investment company that invests directly in Finnish growth companies and into VC funds. Relevant once you are seeking equity investment for your Oy.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>tesi.fi/en</span><div class="pill-row"><span class="pill pill-gov">State-owned</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.helsinkipartners.com/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="advisory" data-name="Helsinki Partners international business investment City of Helsinki"><span class="card-type">International Support</span><span class="card-name">Helsinki Partners</span><span class="card-desc">City of Helsinki's international business development company. Helps foreign companies establish in Helsinki. Runs "Founders to Finland" programme and offers Business Advisors service.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>helsinkipartners.com</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.hel.fi/en/business-and-work/start-a-business/startup-grant" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="advisory" data-name="Helsinki startup grant starttiraha city employment services"><span class="card-type">Grant</span><span class="card-name">Helsinki Startup Grant (Starttiraha)</span><span class="card-desc">City of Helsinki Employment Services offers startup grants to Helsinki residents launching a full-time business. Supports the entrepreneur during early low-revenue months, not setup costs.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>hel.fi — startup-grant</span><div class="pill-row"><span class="pill pill-gov">City of Helsinki</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- INCUBATORS -->
+  <section class="section" data-section="incubators">
+    <div class="section-header"><div class="section-icon" style="background:#E8F0FF">🚀</div><h2>Incubators &amp; Accelerators</h2></div>
+    <p class="incubator-note">All programmes below verified as active in 2026. Many Finnish incubators have closed over the years — this list reflects only those currently running cohorts or accepting applications. Check each website for current intake dates.</p>
+    <div class="card-grid">
+      <a class="card" href="https://maria.io/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="incubators" data-name="Maria 01 Helsinki startup campus accelerator international programme coworking"><span class="card-type">Startup Campus + Accelerator</span><span class="card-name">Maria 01</span><span class="card-desc">Helsinki's largest startup campus (former hospital), hosting 170+ startups and majority of Finnish early-stage VC funds. Rolling membership application. Also runs an international accelerator helping non-Finnish startups establish in Finland and Europe. Spring 2026 batch open.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>maria.io</span><div class="pill-row"><span class="pill pill-paid">Membership fee</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://kiuas.com/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="incubators" data-name="Kiuas accelerator Finland early-stage startup Helsinki Espoo cohort pre-seed"><span class="card-type">Independent Accelerator</span><span class="card-name">Kiuas</span><span class="card-desc">Finland's most active independent startup accelerator (spun out of Aaltoes). Two programmes: 4-week idea validation and 8-week intensive. Optional pre-seed investment of €25–50k for ~5% equity. Two cohorts per year. 700+ alumni, €250M+ raised.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>kiuas.com</span><div class="pill-row"><span class="pill pill-free">Equity-free option</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://startupcenter.aalto.fi/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="incubators" data-name="Aalto Startup Center Espoo accelerator incubator ESA BIC research deep tech university"><span class="card-type">University Accelerator — Espoo</span><span class="card-name">Aalto Startup Center</span><span class="card-desc">Aalto University's accelerator at A Grid, Otaniemi. Programmes: 12-month Business Generator, ESA BIC Finland (space tech), Urban Tech Helsinki, ESA Phi-Lab. Focus on research-based and deep tech startups. Rolling applications.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>startupcenter.aalto.fi</span><div class="pill-row"><span class="pill pill-free">Equity-free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://healthincubatorhelsinki.com/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="incubators" data-name="Health Incubator Helsinki health tech medtech life sciences incubator 3-year programme"><span class="card-type">Sector Incubator — Health Tech</span><span class="card-name">Health Incubator Helsinki</span><span class="card-desc">Finland's first long-term (3-year) incubator for research-based health startups. Run by City of Helsinki and University of Helsinki. 7th cohort starts May 2026. Focuses on diagnostics, medtech, pharma, life sciences, health AI. No equity taken. €65M+ raised by alumni.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>healthincubatorhelsinki.com</span><div class="pill-row"><span class="pill pill-free">No equity taken</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://esabic.fi/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="incubators" data-name="ESA BIC Finland European Space Agency incubator space tech deep tech Espoo Aalto"><span class="card-type">Space Tech Incubator — Espoo</span><span class="card-name">ESA BIC Finland</span><span class="card-desc">European Space Agency's Business Incubation Centre in Finland, run by Aalto Startup Center. Supports space-tech startups. Up to €90k non-dilutive funding (ESA + Business Finland). Biannual rounds. New cohort started January 2026.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>esabic.fi</span><div class="pill-row"><span class="pill pill-free">Up to €90k non-dilutive</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.helsinki.fi/en/innovations-and-cooperation/innovations-and-entrepreneurship/incubator-and-entrepreneurship-services" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="incubators" data-name="Helsinki Incubators University of Helsinki pre-incubator journeys edtech food circular economy"><span class="card-type">University Incubator</span><span class="card-name">Helsinki Incubators — University of Helsinki</span><span class="card-desc">Multiple equity-free programmes for UH students and researchers: Pathways Pre-Incubator (2 months), Journeys Incubator (4 months), thematic tracks in EdTech, Food &amp; Agritech, and Circular Economy. Multiple intakes per year.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>helsinki.fi — incubator-services</span><div class="pill-row"><span class="pill pill-free">Equity-free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.xedu.co/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="incubators" data-name="xEdu edtech accelerator Helsinki education technology learning pedagogy international"><span class="card-type">EdTech Accelerator — Helsinki</span><span class="card-name">xEdu</span><span class="card-desc">EdTech-focused accelerator in Helsinki running 3–4 month programmes twice a year. Focus on pedagogically sound solutions with global market potential. Provides pilot access within Finland's education system. Equity stake taken. Open to international founders. 60+ portfolio companies.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>xedu.co</span><div class="pill-row"><span class="pill pill-paid">Equity taken</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.helsinki.fi/en/networks/helsinki-education-hub/incubator" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="incubators" data-name="Helsinki Education Hub HEH EdTech incubator University of Helsinki 12-week programme"><span class="card-type">EdTech Incubator — Helsinki</span><span class="card-name">Helsinki Education Hub (HEH) Incubator</span><span class="card-desc">12-week EdTech incubator run by University of Helsinki, twice a year. Supports early-stage EdTech startups through product development using learning sciences research. Connects to Helsinki's education system for real-world piloting. Equity-free.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>helsinki.fi — education-hub/incubator</span><div class="pill-row"><span class="pill pill-free">Equity-free</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GRANTS & MAPS -->
+  <section class="section" data-section="grants">
+    <div class="section-header"><div class="section-icon" style="background:#FFF8EC">💶</div><h2>Grants &amp; Ecosystem Maps</h2></div>
+    <div class="card-grid">
+      <a class="card" href="https://www.startup-saatio.fi/general" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="grants" data-name="Startup Foundation grant programme individual project Finland startup-saatio"><span class="card-type">Grant Programme</span><span class="card-name">Startup Foundation — Grant Programmes</span><span class="card-desc">Finnish non-profit funding individuals and not-for-profit projects advancing the startup ecosystem. Individual grants for those beginning an entrepreneurial journey. Project grants for ecosystem-building initiatives. Linked to the Slush and Junction community.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>startup-saatio.fi/general</span><div class="pill-row"><span class="pill pill-free">Grants available</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.startup-saatio.fi/ecosystem-map" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="grants" data-name="Startup Foundation ecosystem map Finland hubs accelerators investors"><span class="card-type">Ecosystem Map</span><span class="card-name">Startup Foundation — Finnish Ecosystem Map</span><span class="card-desc">Interactive map of Finland's startup ecosystem: hubs, accelerators, investors, support organisations, and educational institutions. Use the category filters in the top-left of the map to explore by type.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>startup-saatio.fi/ecosystem-map</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.sisufactory.fi/startup-ecosystem" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="grants" data-name="Sisu Factory Helsinki startup ecosystem directory partners international founders"><span class="card-type">Ecosystem Directory</span><span class="card-name">Sisu Factory — Helsinki Startup Ecosystem</span><span class="card-desc">Directory of Helsinki ecosystem partners by category: events, incubators &amp; accelerators, hubs, and ecosystem organisations. Oriented toward international founders navigating the Finnish ecosystem.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>sisufactory.fi/startup-ecosystem</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://sharp-vinca-ea8.notion.site/1e94c9ae7926802ea85afc7e7fd227b2?v=1e94c9ae792681ad9509000c0631794a" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="grants" data-name="Finland startup ecosystem Notion directory community resource map"><span class="card-type">Ecosystem Directory</span><span class="card-name">Finland Startup Ecosystem — Notion Directory</span><span class="card-desc">Community-maintained Notion database of Finnish startup ecosystem resources. A complement to the Startup Foundation map with a different organisational structure. Community-curated so coverage varies.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>notion.site — Finland ecosystem directory</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- REGISTRATION -->
+  <section class="section" data-section="registration">
+    <div class="section-header"><div class="section-icon" style="background:#EEF2F8">🏛️</div><h2>Registration &amp; Official Registers</h2></div>
+    <div class="card-grid">
+      <a class="card" href="https://www.prh.fi/en/index.html" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="registration" data-name="PRH Patent Registration Office Finland company register"><span class="card-type">Registration Authority</span><span class="card-name">PRH — Finnish Patent &amp; Registration Office</span><span class="card-desc">Where you register your company. Online registration for an Oy costs €275 and typically takes 1–5 business days. Full English documentation. Also handles patents, trademarks, and design rights.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>prh.fi/en</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.ytj.fi/en/index.html" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="registration" data-name="YTJ Business Information System company register Finland ytj"><span class="card-type">Public Register</span><span class="card-name">YTJ — Business Information System</span><span class="card-desc">Finland's public company register. Check name availability, submit your startup notification (perustamisilmoitus) online, and track registration status. All Finnish companies are publicly searchable.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>ytj.fi/en</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span><span class="pill pill-free">Free</span></div></a>
+      <a class="card" href="https://www.suomi.fi/e-services" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="registration" data-name="Suomi.fi digital public services e-ID Finland"><span class="card-type">Digital Identity</span><span class="card-name">Suomi.fi — Government Digital Services</span><span class="card-desc">Finland's government digital portal. Required for e-identification when submitting PRH registration online. Also used for official communications from authorities to your company.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>suomi.fi/e-services</span><div class="pill-row"><span class="pill pill-gov">Official</span></div></a>
+      <a class="card" href="https://www.prh.fi/en/kaupparekisteri/yhtiooikeus/osakeyhtio/perustaminen.html" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="registration" data-name="PRH Oy registration guide articles of association template"><span class="card-type">Step-by-Step Guide</span><span class="card-name">PRH — How to Register an Oy</span><span class="card-desc">PRH's own guide to registering a private limited company. Includes articles of association (yhtiöjärjestys) templates in Finnish and English. €275 online, €380 by post.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>prh.fi — Oy registration guide</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- TAX -->
+  <section class="section" data-section="tax">
+    <div class="section-header"><div class="section-icon" style="background:#FFF8EC">💰</div><h2>Tax, VAT &amp; Pensions</h2></div>
+    <div class="card-grid">
+      <a class="card" href="https://www.vero.fi/en/businesses-and-corporations/about-us/start-a-business/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="tax" data-name="Vero tax administration start a business guide Finland verohallinto"><span class="card-type">Tax Authority</span><span class="card-name">Vero.fi — Starting a Business Guide</span><span class="card-desc">Finnish Tax Administration's guide to tax obligations when starting a company. Covers VAT registration (threshold: €20,000), employer registration, advance tax, and first filing obligations.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>vero.fi/en — start-a-business</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.vero.fi/en/businesses-and-corporations/taxes-and-charges/vat/vat-for-small-business/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="tax" data-name="Vero VAT small business threshold €20000 Finland 2025 2026"><span class="card-type">VAT Guidance</span><span class="card-name">Vero — VAT for Small Businesses</span><span class="card-desc">Official guidance on VAT for small businesses. Registration threshold is €20,000 annual turnover. Standard rate is 25.5%. Register before you exceed the threshold — late registration incurs penalties.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>vero.fi — vat-for-small-business</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.varma.fi/en/entrepreneur/yel-insurance/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="tax" data-name="YEL entrepreneur pension insurance yrittajan elakevakuutus Varma"><span class="card-type">Pension Insurance</span><span class="card-name">YEL — Entrepreneur's Pension Insurance</span><span class="card-desc">Yrittäjän eläkevakuutus — compulsory once income exceeds ~€9,208/year. Covers pension, sickness allowance, and parental benefits. Varma's English page explains it clearly.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>varma.fi/en — yel-insurance</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.yrittajat.fi/en/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="tax" data-name="Yrittajat Finnish entrepreneurs association member services"><span class="card-type">Entrepreneur Association</span><span class="card-name">Suomen Yrittäjät</span><span class="card-desc">Finland's national entrepreneurs' association, 100,000+ members. Legal advice, insurance recommendations, and a nationwide network of local associations. Membership ~€200–400/year.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>yrittajat.fi/en</span><div class="pill-row"><span class="pill pill-paid">Membership fee</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.enterprise-finland.fi/en/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="tax" data-name="Enterprise Finland government portal permits licensing business"><span class="card-type">Government Portal</span><span class="card-name">Enterprise Finland</span><span class="card-desc">Finnish government's official business resource portal. Covers permits, licences, taxation, employment law, and financial support. Reliable English-language starting point for official obligations.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>enterprise-finland.fi/en</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- LEGAL -->
+  <section class="section" data-section="legal">
+    <div class="section-header"><div class="section-icon" style="background:#F0EEF8">⚖️</div><h2>Legal Help, IP &amp; GDPR</h2></div>
+    <div class="card-grid">
+      <a class="card" href="https://www.dottirlaw.com/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="legal" data-name="Dottir law firm Helsinki startup legal tech IP privacy"><span class="card-type">Law Firm</span><span class="card-name">Dottir — Helsinki Startup Law Firm</span><span class="card-desc">Helsinki-based full-service law firm with strong tech and startup focus. Practice areas: Tech &amp; IP, Corporate/M&amp;A, Privacy &amp; Data Protection, Employment, Banking &amp; Finance. Ranked by Chambers &amp; Partners and Legal 500.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>dottirlaw.com</span><div class="pill-row"><span class="pill pill-paid">Paid services</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://fondia.com/en/virtual-lawyer" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="legal" data-name="Fondia virtual lawyer startup subscription legal Finland"><span class="card-type">Legal Services</span><span class="card-name">Fondia — Virtual Lawyer</span><span class="card-desc">Subscription-based legal service. Template agreements, legal Q&amp;A, and on-call lawyers for a monthly fee. One option for companies that need occasional legal support.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>fondia.com/en/virtual-lawyer</span><div class="pill-row"><span class="pill pill-paid">Subscription</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.fvca.fi/en/tools/model-documents/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="legal" data-name="FVCA model documents shareholder agreement SHA term sheet Finland VC"><span class="card-type">Free Templates</span><span class="card-name">FVCA — Model SHA &amp; Term Sheet Documents</span><span class="card-desc">Finnish Venture Capital Association's industry-standard model shareholder agreement and term sheet templates. Widely used in Finnish startup financing rounds. Free to download.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>fvca.fi — model-documents</span><div class="pill-row"><span class="pill pill-free">Free</span></div></a>
+      <a class="card" href="https://tietosuoja.fi/en/home" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="legal" data-name="Tietosuojavaltuutettu data protection ombudsman GDPR Finland privacy"><span class="card-type">Data Protection Authority</span><span class="card-name">Finnish Data Protection Ombudsman</span><span class="card-desc">Finland's official GDPR supervisory authority. Guidance on privacy policy obligations, cookie consent, and when a Data Protection Impact Assessment (DPIA) is required.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>tietosuoja.fi/en</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.prh.fi/en/patents.html" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="legal" data-name="PRH patents trademarks IP protection Finland patentti tavaramerkki"><span class="card-type">IP Registration</span><span class="card-name">PRH — Patents &amp; Trademarks</span><span class="card-desc">PRH handles patent, trademark, and design registration in Finland. Also issues utility model (hyödyllisyysmalli) protection — faster and cheaper than a full patent.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>prh.fi/en/patents</span><div class="pill-row"><span class="pill pill-gov">Official</span><span class="pill pill-eng">English</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- BANKING -->
+  <section class="section" data-section="banking">
+    <div class="section-header"><div class="section-icon" style="background:#E8F8F5">🏦</div><h2>Business Banking</h2></div>
+    <div class="tip-row">
+      <div class="tip" style="--accent:var(--teal)"><strong>Fintech vs traditional banks</strong>Fintech options offer online-only account opening with English interfaces. Traditional banks typically require a branch visit but offer broader services. Compare fees before choosing.</div>
+      <div class="tip" style="--accent:var(--gold)"><strong>Y-tunnus first</strong>You cannot open a business bank account until PRH has issued your Y-tunnus. Download your kaupparekisteriote from ytj.fi immediately after.</div>
+      <div class="tip" style="--accent:var(--navy)"><strong>What banks ask for</strong>Y-tunnus, kaupparekisteriote, articles of association, ID for all directors and beneficial owners (25%+ shareholding).</div>
+    </div>
+    <div class="card-grid">
+      <a class="card" href="https://www.holvi.com/fi-en/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="banking" data-name="Holvi business account Finland fintech English neobank"><span class="card-type">Fintech Bank</span><span class="card-name">Holvi Business Account</span><span class="card-desc">Online-only business account with an English UI. No branch visit required. Finnish-headquartered and FIN-FSA licensed. Plans from €9/month. Integrates with bookkeeping tools. Account opening typically 1–3 days.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>holvi.com/fi-en</span><div class="pill-row"><span class="pill pill-eng">English</span><span class="pill pill-paid">From €9/mo</span></div></a>
+      <a class="card" href="https://www.nordea.fi/en/business/our-offerings/everyday-banking/bank-account.html" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="banking" data-name="Nordea business banking Finland traditional large bank"><span class="card-type">Traditional Bank</span><span class="card-name">Nordea — Business Account</span><span class="card-desc">Finland's largest Nordic bank. Branch visit usually required for new companies. Good for larger transactions, international payments, and credit facilities. Opening 1–3 weeks.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>nordea.fi/en — business banking</span><div class="pill-row"><span class="pill pill-paid">Monthly fee</span></div></a>
+      <a class="card" href="https://www.op.fi/op/yritysasiakkaat/yrityksen-perustaminen" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="banking" data-name="OP Bank cooperative business account Finland"><span class="card-type">Cooperative Bank</span><span class="card-name">OP Bank — Business Account</span><span class="card-desc">Finland's largest bank by assets. Cooperative structure with branches across Finland. More documentation required for new companies. Opening 1–2 weeks. Website primarily in Finnish.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>op.fi — yrityksen-perustaminen</span><div class="pill-row"><span class="pill pill-paid">Monthly fee</span></div></a>
+      <a class="card" href="https://business.danskebank.fi/en/" target="_blank" rel="noopener" style="--accent:var(--dgray)" data-category="banking" data-name="Danske Bank business account Finland Nordic cross-border"><span class="card-type">Traditional Bank</span><span class="card-name">Danske Bank — Business Banking</span><span class="card-desc">Good option for companies with Nordic cross-border operations. Online application available. Partial English service. Opening 1–2 weeks.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>business.danskebank.fi/en</span><div class="pill-row"><span class="pill pill-paid">Monthly fee</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- COMMUNITY & EVENTS -->
+  <section class="section" data-section="community">
+    <div class="section-header"><div class="section-icon" style="background:#FFF8EC">🤝</div><h2>Community, Events &amp; Ecosystem</h2></div>
+    <div class="card-grid">
+      <a class="card" href="https://www.thinkcompany.fi/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="community" data-name="Helsinki Think Company University of Helsinki entrepreneurship free coworking HELSEED"><span class="card-type">University Entrepreneurship</span><span class="card-name">Helsinki Think Company</span><span class="card-desc">Entrepreneurship society of the University of Helsinki. Free co-working on all 4 UH campuses. Runs HELSEED workshops, mentoring, and hackathons. Open to all UH students, researchers, and community members.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>thinkcompany.fi</span><div class="pill-row"><span class="pill pill-free">Free</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.helsinki.fi/en/innovations-and-cooperation/innovations-and-entrepreneurship/incubator-and-entrepreneurship-services/helseed-startup-programme" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="community" data-name="HELSEED Helsinki University student startup funding €10000-€50000"><span class="card-type">Startup Funding Programme</span><span class="card-name">HELSEED — UH Student Startup Programme</span><span class="card-desc">UH entrepreneurship programme for students. Free workshops open to all. University of Helsinki Funds invest €10,000–€50,000 in the strongest student startup teams. 2026 programme active.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>helsinki.fi — helseed-startup-programme</span><div class="pill-row"><span class="pill pill-free">Free workshops</span><span class="pill pill-new">€10k–€50k funding</span></div></a>
+      <a class="card" href="https://slush.org/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="community" data-name="Slush Helsinki startup investor conference November 2026"><span class="card-type">Annual Event — Nov 18–19 2026</span><span class="card-name">Slush 2026</span><span class="card-desc">Annual founder-focused startup conference in Helsinki. 20,000+ attendees, 3,000+ investors, 50+ sectors. November 18–19 2026.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>slush.org</span><div class="pill-row"><span class="pill pill-paid">Ticket required</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://arctic15.com/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="community" data-name="Arctic15 startup conference Helsinki June 2026 investors matchmaking Nordic Baltic"><span class="card-type">Annual Event — Jun 11–12 2026</span><span class="card-name">Arctic15 — Helsinki</span><span class="card-desc">Annual startup-investor matchmaking conference in Helsinki. 60+ countries, structured around 1-on-1 Deal Room meetings. 15th anniversary edition at Cable Factory. Startup tickets from €49.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>arctic15.com</span><div class="pill-row"><span class="pill pill-paid">From €49</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://nordeep.com/" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="community" data-name="NORDEEP deep tech business summit Espoo September 2026 Nordic research startup"><span class="card-type">Annual Event — Sep 16–17 2026</span><span class="card-name">NORDEEP — Deep Tech Summit</span><span class="card-desc">Nordic deep tech business summit in Espoo (Aalto campus). Connects research-based startups with investors, corporates, and talent. Covers AI, space tech, health tech, and energy sectors.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>nordeep.com</span><div class="pill-row"><span class="pill pill-paid">Tickets required</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://shipfestival.fi/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="community" data-name="ship startup festival Kotka Finland early stage pitch competition Xamk annual"><span class="card-type">Annual Event — May 2026 · Kotka</span><span class="card-name">*ship Startup Festival</span><span class="card-desc">Annual early-stage startup festival in Kotka, South-Eastern Finland (not Helsinki). Pitch Captain Competition (€5,000 prize), mentoring programme, workshops. Run by Xamk university.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>shipfestival.fi</span><div class="pill-row"><span class="pill pill-free">Free to attend</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://www.fvca.fi/en/" target="_blank" rel="noopener" style="--accent:var(--gold)" data-category="community" data-name="FVCA Finnish Venture Capital Association VC investor network Finland"><span class="card-type">VC &amp; Investor Network</span><span class="card-name">FVCA — Finnish Venture Capital Association</span><span class="card-desc">Represents Finland's VC and private equity industry. Publishes market data, free model investment documents, and runs events connecting founders with investors.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>fvca.fi/en</span><div class="pill-row"><span class="pill pill-free">Free resources</span><span class="pill pill-eng">English</span></div></a>
+      <a class="card" href="https://foundershouse.fi/" target="_blank" rel="noopener" style="--accent:var(--teal)" data-category="community" data-name="Founders House Helsinki free coworking elite tech founders Wave Ventures Slush 2026"><span class="card-type">Co-working — New 2026</span><span class="card-name">Founders House Helsinki</span><span class="card-desc">Launched February 2026. Free co-working for tech founders, backed by Wave Ventures and Slush. Sähkötalo building, central Helsinki. Selective application. 24/7 workspace, VC intros, events. Up to 15 resident teams.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>foundershouse.fi</span><div class="pill-row"><span class="pill pill-free">Free (selective)</span><span class="pill pill-new">New 2026</span></div></a>
+      <a class="card" href="https://www.aalto.fi/en/entrepreneurship" target="_blank" rel="noopener" style="--accent:var(--navy)" data-category="community" data-name="Aalto University entrepreneurship Startup Sauna ventures program"><span class="card-type">University Ecosystem</span><span class="card-name">Aalto University — Entrepreneurship</span><span class="card-desc">Aalto's entrepreneurship ecosystem including Startup Sauna and Aalto Ventures Program. Open to Aalto students and alumni.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>aalto.fi/en/entrepreneurship</span><div class="pill-row"><span class="pill pill-free">Free access</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- INVOICING TOOLS -->
+  <section class="section" data-section="tools">
+    <div class="section-header"><div class="section-icon" style="background:#F4F6F9">🧾</div><h2>Invoicing Platforms (Light Entrepreneur)</h2></div>
+    <div class="change-alert">
+      <span class="ca-icon">ℹ️</span>
+      <div><strong>Reminder:</strong> These are <strong>not legal entities</strong>. You remain a private individual invoicing through their platform. They handle tax withholding and take a service fee (4–7%). Use as a temporary stepping stone before registering an Oy or Tmi.</div>
+    </div>
+    <div class="card-grid">
+      <a class="card" href="https://www.ukko.fi/en/" target="_blank" rel="noopener" style="--accent:var(--mgray)" data-category="tools" data-name="Ukko.fi light entrepreneur kevytyrittaja invoicing Finland platform"><span class="card-type">Light Entrepreneur Platform</span><span class="card-name">Ukko.fi</span><span class="card-desc">A light entrepreneur (kevytyrittäjä) invoicing platform. Invoice clients through the platform — they handle tax withholding and basic insurances. Service fee 4–7%. English interface available. Does NOT register you as a company.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>ukko.fi/en</span><div class="pill-row"><span class="pill pill-eng">English</span><span class="pill pill-paid">4–7% fee</span></div></a>
+      <a class="card" href="https://laskuyrittaja.fi/en/" target="_blank" rel="noopener" style="--accent:var(--mgray)" data-category="tools" data-name="Laskuyrittaja light entrepreneur invoicing alternative Finland"><span class="card-type">Light Entrepreneur Platform</span><span class="card-name">Laskuyrittäjä</span><span class="card-desc">Alternative invoicing platform for light entrepreneurs. Same model as Ukko.fi — invoice clients without a registered company. Compare fees and services before choosing. Not a legal entity.</span><span class="card-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>laskuyrittaja.fi/en</span><div class="pill-row"><span class="pill pill-eng">English</span><span class="pill pill-paid">Fee-based</span></div></a>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- GLOSSARY -->
+  <section class="section" data-section="all">
+    <div class="section-header"><div class="section-icon" style="background:#EEF2F8">📖</div><h2>Finnish Business Terms Reference</h2></div>
+    <div class="glossary-wrap">
+      <table>
+        <thead><tr style="background:var(--navy)"><th style="color:var(--teal)">Finnish Term</th><th style="color:var(--white)">English</th><th style="color:var(--mgray)" class="hide-mobile">In Practice</th></tr></thead>
+        <tbody id="glossaryBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <div class="empty-state" id="emptyState"><p>No resources matched "<span id="searchTerm"></span>". Try a broader term.</p></div>
+
+</main>
+
+<footer>
+  <p>Setting Up Your Business in Finland — Resource Guide · Verified April 2026 ·
+    <a href="https://www.hel.fi/en/business-and-work/start-a-business" target="_blank" rel="noopener">Business Helsinki</a> ·
+    <a href="https://www.prh.fi/en/index.html" target="_blank" rel="noopener">prh.fi</a> ·
+    <a href="https://www.vero.fi/en/" target="_blank" rel="noopener">vero.fi</a>
+  </p>
+</footer>
+
+<script>
+const glossary = [
+  ["Osakeyhtiö (Oy)","Private Limited Company","Main startup vehicle; limited liability; investor-ready"],
+  ["Toiminimi (Tmi)","Sole Trader / Trade Name","Simplest form; no liability separation from person"],
+  ["Osuuskunta","Cooperative","Member-owned; democratic governance; rarely VC-funded"],
+  ["Avoin yhtiö (Ay)","General Partnership","2+ partners; all personally liable; uncommon in tech"],
+  ["Kommandiittiyhtiö (Ky)","Limited Partnership","Silent partner structure; very rare in modern startups"],
+  ["Y-tunnus","Business ID","7-digit number issued by PRH; needed for bank, invoicing, tax"],
+  ["Tilikausi","Financial Year","Usually Jan–Dec; any 12-month period; set in articles"],
+  ["Tilintarkastaja","Auditor","Mandatory above certain size thresholds (OYL)"],
+  ["Tilitoimisto","Accounting Firm","Your bookkeeper or accountant; mandatory record-keeping for Oy"],
+  ["Verohallinto","Tax Administration","Finland's tax authority at vero.fi"],
+  ["Yhtiöjärjestys","Articles of Association","Filed with PRH; must include name, municipality, toimiala"],
+  ["Osakassopimus","Shareholders' Agreement","Private co-founder contract; not filed publicly"],
+  ["Kaupparekisteriote","Trade Register Extract","Official PRH document proving your company exists"],
+  ["Perustamisilmoitus","Startup Notification","Registration form submitted to PRH/YTJ"],
+  ["Toimiala","Line of Business","Stated in articles; keep broad for flexibility"],
+  ["YEL","Entrepreneur Pension Ins.","Yrittäjän eläkevakuutus; compulsory above ~€9,208/yr"],
+  ["ALV (arvonlisävero)","VAT","25.5% standard; register required above €20,000/yr turnover"],
+  ["Kevytyrittäjä","Light Entrepreneur","Person invoicing via platform (Ukko.fi) without company"],
+  ["Tietosuoja","Data Protection","GDPR compliance; authority = tietosuojavaltuutettu"],
+  ["Starttiraha","Startup Grant","City employment services grant for new full-time entrepreneurs"],
+  ["Patentti","Patent","Technical invention protection; registered at PRH; up to 20 yrs"],
+  ["Tavaramerkki","Trademark","Brand/logo protection; registered at PRH"],
+  ["Pääomalaina","Capital Loan","Subordinated loan to company; common early-stage tool"],
+  ["Hyödyllisyysmalli","Utility Model","Faster/cheaper IP protection than patent; also via PRH"],
+];
+const tbody = document.getElementById('glossaryBody');
+glossary.forEach((row, i) => {
+  const tr = document.createElement('tr');
+  tr.style.background = i % 2 === 0 ? '#fff' : '#F4F6F9';
+  tr.innerHTML = `<td style="padding:0.55rem 1rem;font-weight:600;color:var(--navy)">${row[0]}</td><td style="padding:0.55rem 1rem;color:var(--teal);font-weight:500">${row[1]}</td><td style="padding:0.55rem 1rem;color:var(--dgray)" class="hide-mobile">${row[2]}</td>`;
+  tbody.appendChild(tr);
+});
+
+const filterBtns = document.querySelectorAll('.filter-btn');
+const sections = document.querySelectorAll('.section[data-section]');
+const dividers = document.querySelectorAll('.divider');
+const quickFacts = document.getElementById('quickFacts');
+
+filterBtns.forEach(btn => {
+  btn.addEventListener('click', () => {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    sections.forEach(sec => sec.classList.toggle('hidden', !(f === 'all' || sec.dataset.section === f || sec.dataset.section === 'all')));
+    dividers.forEach(d => d.style.display = f === 'all' ? '' : 'none');
+    quickFacts.style.display = f === 'all' ? '' : 'none';
+    document.getElementById('searchInput').value = '';
+    document.getElementById('emptyState').classList.remove('visible');
+    document.querySelectorAll('.card').forEach(c => c.style.display = '');
+  });
+});
+
+const searchInput = document.getElementById('searchInput');
+const emptyState = document.getElementById('emptyState');
+const searchTerm = document.getElementById('searchTerm');
+const allCards = document.querySelectorAll('.card');
+
+searchInput.addEventListener('input', () => {
+  const q = searchInput.value.toLowerCase().trim();
+  if (!q) {
+    filterBtns.forEach(b => b.classList.remove('active'));
+    document.querySelector('[data-filter="all"]').classList.add('active');
+    sections.forEach(s => s.classList.remove('hidden'));
+    dividers.forEach(d => d.style.display = '');
+    quickFacts.style.display = '';
+    allCards.forEach(c => c.style.display = '');
+    emptyState.classList.remove('visible');
+    return;
+  }
+  filterBtns.forEach(b => b.classList.remove('active'));
+  quickFacts.style.display = 'none';
+  dividers.forEach(d => d.style.display = 'none');
+  let any = false;
+  allCards.forEach(card => {
+    const match = ((card.dataset.name || '') + ' ' + card.textContent).toLowerCase().includes(q);
+    card.style.display = match ? '' : 'none';
+    if (match) any = true;
+  });
+  sections.forEach(sec => sec.classList.toggle('hidden', ![...sec.querySelectorAll('.card')].some(c => c.style.display !== 'none')));
+  searchTerm.textContent = searchInput.value;
+  emptyState.classList.toggle('visible', !any);
+});
+</script>
+</body>
+</html>
